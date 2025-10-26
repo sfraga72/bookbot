@@ -1,2 +1,3 @@
 # bookbot
-Boot.Dev, the come-back
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
